@@ -136,7 +136,43 @@ This repository contains my day-wise Python learning journey and coding practice
 - tuples.py
 - tuple_methods.py
 - practice_questions.py
+---
 
+## 📅 Day-08
+
+### Topics Covered
+- Sets
+- Creating Sets
+- Unique Elements
+- Unordered Nature of Sets
+- Mutable Sets
+- Empty Sets
+- Set Indexing and Slicing
+- Looping Through Sets
+- Set Methods
+- `add()` Method
+- `update()` Method
+- `remove()` Method
+- `discard()` Method
+- `pop()` Method
+- `clear()` Method
+- `copy()` Method
+- Set Operations
+- `union()` Method
+- `intersection()` Method
+- `difference()` Method
+- `symmetric_difference()` Method
+- `issubset()` Method
+- `issuperset()` Method
+- `isdisjoint()` Method
+- Set Operators (`|`, `&`, `-`, `^`, `<=`, `>=`)
+- Set Practice Questions
+
+### Files
+- sets.py
+- set_methods.py
+- practice_questions.py
+  
 # 🎯 Goal
 
 Build a strong foundation in Python before moving to:
