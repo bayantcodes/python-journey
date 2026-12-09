@@ -77,6 +77,7 @@ This repository contains my day-wise Python learning journey and coding practice
 - pass.py
 
 ---
+
 ## 📅 Day-05
 
 ### Topics Covered
@@ -97,11 +98,12 @@ This repository contains my day-wise Python learning journey and coding practice
 - practice_question.py
 
 ---
+
 ## 📅 Day-06
 
 ### Topics Covered
 - List
-- List methods
+- List Methods
 - List Practice Questions
 
 ### Files
@@ -109,7 +111,6 @@ This repository contains my day-wise Python learning journey and coding practice
 - list_methods.py
 - practice_questions.py
 
----
 ---
 
 ## 📅 Day-07
@@ -136,6 +137,7 @@ This repository contains my day-wise Python learning journey and coding practice
 - tuples.py
 - tuple_methods.py
 - practice_questions.py
+
 ---
 
 ## 📅 Day-08
@@ -172,11 +174,51 @@ This repository contains my day-wise Python learning journey and coding practice
 - sets.py
 - set_methods.py
 - practice_questions.py
-  
+
+---
+
+## 📅 Day-09
+
+### Topics Covered
+- Dictionaries
+- Creating Dictionaries
+- Accessing Dictionary Values
+- Adding New Items
+- Updating Values
+- Removing Items
+- Checking if Key Exists
+- Dictionary Length
+- Dictionary Methods
+- `get()` Method
+- `keys()` Method
+- `values()` Method
+- `items()` Method
+- `update()` Method
+- `pop()` Method
+- `popitem()` Method
+- `copy()` Method
+- `setdefault()` Method
+- `clear()` Method
+- Looping Through Dictionaries
+- Dictionary with If Conditions
+- Dictionary Practice Questions
+
+### Files
+- dictionaries.py
+- dictionary_methods.py
+- dictionary_looping.py
+- practice_questions.py
+
+---
+
 # 🎯 Goal
 
 Build a strong foundation in Python before moving to:
 
+- File Handling
+- Exception Handling
+- Modules and Packages
+- Recursion
 - Object-Oriented Programming (OOP)
 - Data Structures & Algorithms
 - NumPy
