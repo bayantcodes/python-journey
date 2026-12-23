@@ -211,11 +211,40 @@ This repository contains my day-wise Python learning journey and coding practice
 
 ---
 
+## 📅 Day-10
+
+### Topics Covered
+- File Handling
+- Opening and Closing Files
+- File Modes (`r`, `w`, `a`, `x`)
+- Reading Files
+- `read()` Method
+- `readline()` Method
+- `readlines()` Method
+- Writing Files
+- `write()` Method
+- `writelines()` Method
+- Using `with open()`
+- File Pointer
+- `tell()` Method
+- `seek()` Method
+- `flush()` Method
+- `truncate()` Method
+
+### Files
+- file_handling.py
+- file_modes.py
+- file_reading.py
+- file_writing.py
+- file_pointer.py
+- practice_questions.py
+
+---
+
 # 🎯 Goal
 
 Build a strong foundation in Python before moving to:
 
-- File Handling
 - Exception Handling
 - Modules and Packages
 - Recursion
