@@ -265,6 +265,23 @@ This repository contains my day-wise Python learning journey and coding practice
 
 ---
 
+## 📅 Day-12
+
+### Topics Covered
+- `enumerate()` Function
+- Using `enumerate()` with For Loop
+- Custom Starting Index with `start`
+- `zip()` Function
+- Combining Multiple Lists Using `zip()`
+- Using `zip()` with For Loop
+- Working with Multiple Iterables
+
+### Files
+- enumerate_function.py
+- zip_function.py
+
+---
+
 # 🎯 Learning Goals
 
 My goal is to build a strong foundation in Python and prepare for a career as an AI Engineer.
