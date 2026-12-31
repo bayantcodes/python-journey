@@ -102,7 +102,7 @@ This repository contains my day-wise Python learning journey and coding practice
 ## 📅 Day-06
 
 ### Topics Covered
-- List
+- Lists
 - List Methods
 - List Practice Questions
 
@@ -241,20 +241,47 @@ This repository contains my day-wise Python learning journey and coding practice
 
 ---
 
-# 🎯 Goal
+## 📅 Day-11
 
-Build a strong foundation in Python before moving to:
-
+### Topics Covered
 - Exception Handling
+- Runtime Errors
+- `try` Block
+- `except` Block
+- Multiple Exceptions
+- `else` Block
+- `finally` Block
+- `raise` Keyword
+- Built-in Exceptions
+- Custom Exceptions
+- Exception Handling Practice Questions
+
+### Files
+- exception_handling.py
+- multiple_exceptions.py
+- raise_keyword.py
+- custom_exceptions.py
+- practice_questions.py
+
+---
+
+# 🎯 Learning Goals
+
+My goal is to build a strong foundation in Python and prepare for a career as an AI Engineer.
+
+### Upcoming Topics
 - Modules and Packages
 - Recursion
 - Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
+- Data Structures & Algorithms (DSA)
 - NumPy
 - Pandas
 - Machine Learning
 - Artificial Intelligence
+- Generative AI
 
 ---
 
 ⭐ Thank you for visiting my repository!
+
+**Learning, Practicing and Growing Every Day! 🚀**
